@@ -1,0 +1,16 @@
+services:
+  pepix:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: distribution.arsac-baptiste.dev/pepix:latest
+    container_name: pepix
+    restart: unless-stopped
+    ports:
+      - "8081:8080"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s

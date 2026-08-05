@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/migrations/01_create_tables.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/migrations/02_add_categories.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/migrations/03_add_gauges.sql" dialect="SQLite" />
+  </component>
+</project>
