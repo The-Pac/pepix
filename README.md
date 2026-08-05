@@ -1,8 +1,8 @@
-# Nursery Management Platform
+# PÉPIX
 
 ## Overview
 
-A web application designed to streamline nursery management operations by providing a centralized, visual, and collaborative planning system. Built with Leptos and Axum, the platform replaces error-prone spreadsheet workflows with an interactive map-based interface for managing nursery layouts, plant zones, and operational tasks.
+PÉPIX is a web application designed to streamline nursery management operations by providing a centralized, visual, and collaborative planning system. Built with Leptos and Axum, the platform replaces error-prone spreadsheet workflows with an interactive map-based interface for managing nursery layouts, plant zones, and operational tasks.
 
 ## Description
 
